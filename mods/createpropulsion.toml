@@ -1,9 +1,9 @@
 id = "createpropulsion"
 kind = "native-mod"
 name = "Create Propulsion: Simulated"
-summary = "Create Propulsion: Simulated — unofficial Horizon port (MIT) for ATM10 Aeronautics (66% parity, Minecraft 26.4.1)."
+summary = "Create Propulsion: Simulated — unofficial Horizon port (GPL-3.0-or-later AND CC-BY-NC-SA-4.0) for ATM10 Aeronautics (66% parity, Minecraft 26.4.1)."
 description = """
-An unofficial, alpha Horizon port of [Create Propulsion: Simulated](https://www.curseforge.com/minecraft/mc-mods/create-propulsion-simulated) by **Sergey Feduk, Tronco_78, Bunting_chj, SSnowly, KyivSec** (licensed `MIT`). Original copyright, `LICENSE`, and `NOTICE` attributions are preserved inside the package. This port is not affiliated with or supported by the original author(s); please report Horizon-specific bugs to [this repository](https://github.com/Dawnforger/atm10-aeronautics-horizon/issues).
+An unofficial, alpha Horizon port of [Create Propulsion: Simulated](https://www.curseforge.com/minecraft/mc-mods/create-propulsion-simulated) by **Sergey Feduk, Tronco_78, Bunting_chj, SSnowly, KyivSec** (licensed `GPL-3.0-or-later AND CC-BY-NC-SA-4.0`). Original copyright, `LICENSE`, and `NOTICE` attributions are preserved inside the package. This port is not affiliated with or supported by the original author(s); please report Horizon-specific bugs to [this repository](https://github.com/Dawnforger/atm10-aeronautics-horizon/issues).
 
 **Port parity:** ~**66%** (tracked in the ATM10 Aeronautics Horizon parity audit).
 
@@ -21,7 +21,7 @@ This is a **native mod**: the Horizon Launcher compiles it after asking you to t
 authors = ["Sergey Feduk", "Tronco_78", "Bunting_chj", "SSnowly", "KyivSec", "Dawnforger"]
 owners = ["Dawnforger"]
 owner_ids = [73370299]
-license = "MIT"
+license = "GPL-3.0-or-later AND CC-BY-NC-SA-4.0"
 source = "https://github.com/Dawnforger/atm10-aeronautics-horizon"
 icon = "icons/createpropulsion.png"
 categories = ["technology", "worldgen"]
@@ -32,5 +32,5 @@ version = "0.1.0-alpha.1"
 published = "2026-12-30"
 game = "26.4.1"
 file = "createpropulsion-0.1.0-alpha.1.hmod"
-sha256 = "77ab5a9ffb3faca174498b5668ee9110429842f0ea5393b1b681c094c1b4b5ed"
+sha256 = "18fb04acf23b00248448616510638384e236819ed34d7300cbbe2561b1fd1313"
 changelog = "Initial Horizon registry release for Minecraft 26.4.1 (SDK 0342a42, mixins 4b21053). 100% standalone .hmod with zero [[jar]] downloads and zero Minecraft texture matches."
