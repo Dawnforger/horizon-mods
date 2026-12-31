@@ -18,6 +18,8 @@ Unofficial Horizon port of Clean Swing (All Rights Reserved). Clean-room Rust re
 - Survival players skip permanently invulnerable entities (creative players can hit them); upstream Entity.isAttackable() is true regardless of Invulnerable.
 - Headless spec verifies the [[jar]] #cleanswing:ignore_block tag across short_grass, tall_grass, cobweb, fern, torch, and wall_torch; automated live left-click combat swing against entities inside grass is not yet scriptable via horizon-ctl.
 
+**Multiplayer notice:** Some servers may not allow this mod (it lets attacks pass through grass/plants when enabled on the server); check the server's rules first.
+
 This is a **native mod**: the Horizon Launcher compiles it after asking you to trust its source, and it runs with your account permissions. It contains no Minecraft/Mojang code, assets, or textures (verified with Horizon's `texture_review.py`). Pinned to game `26.4.1`, Horizon SDK `0342a42` (Nightly 2026-12-25), and `horizon-mixins` `4b21053`. Full corresponding source: https://github.com/Dawnforger/atm10-aeronautics-horizon.
 """
 authors = ["Dawnforger"]
@@ -34,5 +36,5 @@ version = "0.1.0-alpha.1"
 published = "2026-12-30"
 game = "26.4.1"
 file = "cleanswing-0.1.0-alpha.1.hmod"
-sha256 = "6ddbcf6f9481c585d942e6f688f4279ec1c44ccddd534eaf764bce542eef8b4c"
+sha256 = "ac4bf3c225dbd110c6b84c95155dd3ff73890a7f3873a8ba77083f6095af7683"
 changelog = "Initial Horizon registry release for Minecraft 26.4.1 (SDK 0342a42, mixins 4b21053). 100% standalone .hmod with zero [[jar]] downloads and zero Minecraft texture matches."
