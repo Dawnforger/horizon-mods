@@ -7,7 +7,7 @@ An unofficial, alpha Horizon port of [Create Propulsion: Simulated](https://www.
 
 **Port parity:** ~**66%** (tracked in the ATM10 Aeronautics Horizon parity audit).
 
-Unofficial Horizon port of Create Propulsion: Simulated (MIT License). Clean-room Rust rewrite matching ATM10 Aeronautics behavior: thrusters (liquid, solid, ion, vector, creative), fuels, coral generator, burners, stirling engine, redstone transmission/converter, tilt adapters, cables, platinum ores/tanks/vessels, wings, and contraption scan tools.
+Unofficial Horizon port of Create Propulsion: Simulated (GPL-3.0-or-later code, CC-BY-NC-SA-4.0 assets). Clean-room Rust rewrite matching ATM10 Aeronautics behavior: thrusters (liquid, solid, ion, vector, creative), fuels, coral generator, burners, stirling engine, redstone transmission/converter, tilt adapters, cables, platinum ores/tanks/vessels, wings, and contraption scan tools.
 
 **Known alpha gaps:**
 - Sable rigid-body physics force application and moving contraption assembly (Sable absent on Horizon 0342a42); assembler/contraption tools perform bounded 6-connected BFS scan
